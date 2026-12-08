@@ -7,7 +7,7 @@
 <meta name="googlebot" content="noindex, nofollow">
 <meta name="referrer" content="no-referrer">
 <meta name="format-detection" content="telephone=no">
-<meta name="theme-color" content="#33050F">
+<meta name="theme-color" content="#1C0208">
 <title>RSVP tracker · Deepakraj &amp; Pavithra</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='29' fill='%235B0B1E' stroke='%23D4A537' stroke-width='3'/%3E%3Ctext x='32' y='40' font-family='Georgia,serif' font-style='italic' font-size='21' fill='%23F5DC93' text-anchor='middle'%3ED%26amp;P%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -18,11 +18,11 @@
    Shares the invite's palette; replies live in this browser's localStorage. */
 :root{
   --silk:#5B0B1E; --silk-2:#7A1029; --silk-deep:#33050F; --kumkum:#B3132B;
-  --peacock:#0B5D56; --peacock-2:#0F766B; --peacock-deep:#063C38; --peacock-soft:#E1EFEA;
+  --peacock:#0B5D56; --peacock-2:#0F766B; --peacock-deep:#063C38; --peacock-soft:rgba(15,118,107,.22);
   --mango:#2E6A3A; --turmeric:#E8A51C; --marigold:#EA7A12; --rani:#B3195E;
-  --gold:#D4A537; --gold-hi:#F5DC93; --gold-lo:#9A6F22; --gold-ink:#7E5A17; --gold-soft:#EBD49A; --gold-pale:#FBF1DA;
-  --sandal:#F7ECD6; --sandal-2:#F2E2C3; --ivory:#FFF9EE; --line:#EAD8B5; --line-2:#DBC394;
-  --ink:#2A120C; --muted:#6E5546; --cream:#FBEFD3; --cream-2:rgba(251,239,211,.8);
+  --gold:#D4A537; --gold-hi:#F5DC93; --gold-lo:#9A6F22; --gold-ink:#E9C770; --gold-soft:#EBD49A; --gold-pale:rgba(245,220,147,.12);
+  --sandal:#1C0208; --sandal-2:#2A040C; --ivory:#22030A; --line:rgba(245,220,147,.26); --line-2:rgba(245,220,147,.38);
+  --ink:#FBEFD3; --muted:rgba(251,239,211,.74); --night:#1C0208; --cream:#FBEFD3; --cream-2:rgba(251,239,211,.8);
   --zari:linear-gradient(100deg,#9A6F22,#D4A537 22%,#F7E3A0 38%,#D4A537 52%,#A8781F 70%,#E9C770 86%,#9A6F22);
   --zari-v:linear-gradient(180deg,#FDF0C4,#EBC872 38%,#D4A537 62%,#A8781F);
   --butta:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='72' height='72' viewBox='0 0 72 72'%3E%3Cg fill='%23B8892C' fill-opacity='.15'%3E%3Cpath d='M18 8c6 0 10 5 10 11c0 7-5.5 12-12 12c-4 0-7-2.6-7-6c0-3 2.3-5.2 5.4-5.2c2.4 0 3.8-1.4 3.8-3.6c0-3.4-2.6-5-.2-8.2Z'/%3E%3Cpath d='M54 44c6 0 10 5 10 11c0 7-5.5 12-12 12c-4 0-7-2.6-7-6c0-3 2.3-5.2 5.4-5.2c2.4 0 3.8-1.4 3.8-3.6c0-3.4-2.6-5-.2-8.2Z'/%3E%3Ccircle cx='54' cy='18' r='1.7'/%3E%3Ccircle cx='50' cy='18' r='1'/%3E%3Ccircle cx='58' cy='18' r='1'/%3E%3Ccircle cx='54' cy='14' r='1'/%3E%3Ccircle cx='54' cy='22' r='1'/%3E%3Ccircle cx='18' cy='54' r='1.7'/%3E%3Ccircle cx='14' cy='54' r='1'/%3E%3Ccircle cx='22' cy='54' r='1'/%3E%3Ccircle cx='18' cy='50' r='1'/%3E%3Ccircle cx='18' cy='58' r='1'/%3E%3C/g%3E%3C/svg%3E");
@@ -34,7 +34,7 @@
   --sans:"Plus Jakarta Sans",Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
   --tamil:"Noto Serif Tamil","Tamil Sangam MN","Latha","Nirmala UI",serif;
   --r:20px;
-  --shadow:0 1px 2px rgba(91,11,30,.06),0 18px 38px -22px rgba(91,11,30,.5);
+  --shadow:0 30px 60px -30px rgba(8,0,3,.85);
   --ease:cubic-bezier(.2,.7,.2,1);
 }
 *,*::before,*::after{box-sizing:border-box}
@@ -172,6 +172,76 @@ input:focus,textarea:focus{outline:none;border-color:var(--gold);box-shadow:0 0 
 .entry .del:hover{background:#F8E4E2;color:#B3261E}
 .toast{position:fixed;left:50%;bottom:calc(92px + env(safe-area-inset-bottom));z-index:120;transform:translate(-50%,16px);max-width:calc(100% - 40px);padding:11px 18px;border-radius:999px;background:var(--silk-deep);border:1px solid rgba(212,165,55,.55);color:var(--cream);font:500 13.5px/1.35 var(--sans);text-align:center;opacity:0;pointer-events:none;transition:opacity .3s,transform .3s var(--ease)}
 .toast.show{opacity:1;transform:translate(-50%,0)}
+/* =========================================================
+   Glass & silk — dark silk ground, HD photo and video layers,
+   frosted glass cards. (Avoid opacity/filter/mask on any
+   ancestor of a glass card: it would cut off the blur.)
+   ========================================================= */
+:root{
+  --glass:linear-gradient(155deg,rgba(122,16,41,.46),rgba(34,3,10,.42));
+  --glass-soft:linear-gradient(155deg,rgba(255,246,228,.13),rgba(255,246,228,.05));
+  --glass-chip:linear-gradient(155deg,rgba(255,246,228,.17),rgba(255,246,228,.06));
+  --glass-pea:linear-gradient(155deg,rgba(11,93,86,.5),rgba(3,32,30,.46));
+  --glass-edge:inset 0 1px 0 rgba(255,240,210,.28),inset 0 -1px 0 rgba(0,0,0,.25);
+  --blur:blur(20px) saturate(160%);
+  --script:"Pinyon Script","Snell Roundhand","Apple Chancery",cursive;
+  --zari-lt:linear-gradient(100deg,#D9B45A,#F3DA94 28%,#FDF0C4 50%,#F3DA94 72%,#D9B45A);
+}
+body{background:radial-gradient(120% 50% at 50% 0%,rgba(122,16,41,.4),transparent 60%),var(--butta-d) 0 0/72px 72px,var(--night)}
+h1,h2,h3{color:var(--cream)}
+.sec-head h2{background:var(--zari-lt);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 3px 14px rgba(0,0,0,.55))}
+.sec-head .lede{color:var(--muted)}
+.sec-head .num{color:var(--gold-hi)}
+.kicker{color:var(--gold-ink)}
+
+/* glass surfaces */
+.card{position:relative;overflow:hidden;background:var(--glass);-webkit-backdrop-filter:var(--blur);backdrop-filter:var(--blur);
+  border:1px solid rgba(245,220,147,.34);box-shadow:var(--shadow),var(--glass-edge)}
+.frame::before{border-color:rgba(245,220,147,.3)}
+.card::after,.sheen::after{content:"";position:absolute;top:-10%;bottom:-10%;left:-70%;width:45%;pointer-events:none;
+  background:linear-gradient(100deg,transparent,rgba(255,240,210,.11) 50%,transparent);transform:skewX(-14deg);animation:gsheen 11s ease-in-out infinite}
+.card:nth-of-type(2n)::after{animation-delay:-4s}
+@keyframes gsheen{0%,55%{transform:translateX(0) skewX(-14deg)}100%{transform:translateX(480%) skewX(-14deg)}}
+.sheen{position:absolute;inset:0;border-radius:inherit;overflow:hidden;pointer-events:none}
+
+/* photo and video layers behind a section */
+.sec{isolation:isolate}
+.sec-bg{position:absolute;inset:0;z-index:-1;overflow:hidden;pointer-events:none;--bg:var(--night)}
+.ph{position:absolute;left:0;right:0;height:900px;overflow:hidden}
+.ph img,.ph video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:var(--o,.6)}
+.ph::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,var(--bg) 0,rgba(28,2,8,.5) 24%,rgba(28,2,8,.55) 76%,var(--bg) 100%)}
+.ph.top{top:0;height:min(820px,110svh)}
+.ph.top::after{background:linear-gradient(180deg,rgba(28,2,8,.8) 0,rgba(28,2,8,.38) 28%,rgba(28,2,8,.42) 62%,var(--bg) 100%)}
+.ph.kb img{animation:kb 28s ease-in-out infinite alternate}
+@keyframes kb{from{transform:scale(1.02)}to{transform:scale(1.14) translate(-1.5%,-1.5%)}}
+.peacock .sec-bg{--bg:#04211F}
+.peacock .ph::after{background:linear-gradient(180deg,var(--bg) 0,rgba(4,33,31,.5) 24%,rgba(4,33,31,.55) 76%,var(--bg) 100%)}
+.peacock .ph.top::after{background:linear-gradient(180deg,rgba(4,33,31,.85) 0,rgba(4,33,31,.4) 30%,rgba(4,33,31,.45) 62%,var(--bg) 100%)}
+
+/* buttons on dark glass */
+.btn.primary{background:linear-gradient(180deg,#8E1631,var(--silk));border-color:rgba(245,220,147,.5);color:var(--cream);box-shadow:0 12px 26px -12px rgba(0,0,0,.8),inset 0 1px 0 rgba(255,220,180,.22)}
+.btn.primary:hover{background:linear-gradient(180deg,#A01A38,#6A0D23)}
+.btn.ghost,.btn.soft{background:var(--glass-chip);border-color:rgba(245,220,147,.42);color:var(--gold-hi);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+.btn.ghost:hover,.btn.soft:hover{background:rgba(245,220,147,.16)}
+.btn.ghost-lt{background:var(--glass-chip);border-color:rgba(245,220,147,.5);-webkit-backdrop-filter:blur(12px) saturate(150%);backdrop-filter:blur(12px) saturate(150%)}
+
+/* opening doors: the title sits on a glass arch */
+/* RSVP */
+.band{background:var(--night);border-block:1px solid rgba(245,220,147,.14)}
+input[type=text],input[type=tel],textarea{background:rgba(255,246,228,.07);border-color:rgba(245,220,147,.34);color:var(--cream)}
+input::placeholder,textarea::placeholder{color:rgba(251,239,211,.45)}
+input:focus,textarea:focus{background:rgba(255,246,228,.1);border-color:var(--gold-hi);box-shadow:0 0 0 4px rgba(212,165,55,.22)}
+input:-webkit-autofill{-webkit-text-fill-color:var(--cream);box-shadow:0 0 0 100px #2E0711 inset;caret-color:var(--cream)}
+.invalid{border-color:#FF8A7A!important;box-shadow:0 0 0 4px rgba(255,138,122,.18)!important}
+.opt-in .face{background:rgba(255,246,228,.07);border-color:rgba(245,220,147,.3)}
+.opt-in input:checked + .face{background:rgba(212,165,55,.18);border-color:var(--gold-hi);box-shadow:inset 0 0 0 1px var(--gold-hi)}
+.tick{border-color:rgba(245,220,147,.45);color:var(--silk-deep)}
+.opt-in input:checked + .face .tick{background:var(--zari);border-color:var(--gold-hi)}
+.stepper{background:rgba(255,246,228,.07);border-color:rgba(245,220,147,.34)}
+.stepper button{color:var(--gold-hi)}
+.stepper button:hover{background:rgba(245,220,147,.12)}
+.stepper button:disabled{color:rgba(251,239,211,.28)}
+.err{color:#FFB4A9}
 /* ---------- host page ---------- */
 .toast{bottom:calc(22px + env(safe-area-inset-bottom))}
 .top{position:relative;text-align:center;color:var(--cream);padding:0 0 46px;
@@ -209,6 +279,26 @@ input[type=search]:focus{outline:none;border-color:var(--gold);box-shadow:0 0 0 
   .log{position:sticky;top:16px}
   .panel{padding:28px 26px 24px}
 }
+/* ---------- glass & silk (host) ---------- */
+.host-bg{position:fixed;inset:0;z-index:-1;pointer-events:none;background:var(--night)}
+.host-bg img{width:100%;height:100%;object-fit:cover;opacity:.75}
+.host-bg::after{content:"";position:absolute;inset:0;background:radial-gradient(90% 60% at 50% 35%,rgba(28,2,8,.1),rgba(28,2,8,.7)),linear-gradient(180deg,rgba(28,2,8,.5),rgba(28,2,8,.1) 30%,rgba(28,2,8,.55))}
+html{background:var(--night)}
+body{background:none}
+.top{background:none}
+.top::after{opacity:.6}
+.top h1{filter:drop-shadow(0 4px 16px rgba(0,0,0,.55))}
+.tracker{background:var(--glass);border-color:rgba(245,220,147,.42)}
+.paste{background:var(--glass-chip);border-color:rgba(245,220,147,.34)}
+input[type=search]{background:rgba(255,246,228,.07);border-color:rgba(245,220,147,.34);color:var(--cream)}
+input[type=search]:focus{border-color:var(--gold-hi)}
+.entry{background:var(--glass-chip);border-color:rgba(245,220,147,.26)}
+.pill.yes{background:rgba(15,118,107,.32);color:#A8EBDD}
+.pill.no{background:rgba(179,19,43,.3);color:#FFB4A9}
+.pill.host{background:rgba(245,220,147,.14);color:var(--gold-hi)}
+.entry .del:hover{background:rgba(255,138,122,.16);color:#FFB4A9}
+.entry .edit:hover{background:rgba(245,220,147,.14);color:var(--gold-hi)}
+.empty{border-color:rgba(245,220,147,.32)}
 </style>
 </head>
 <body>
@@ -258,6 +348,7 @@ input[type=search]:focus{outline:none;border-color:var(--gold);box-shadow:0 0 0 
   <symbol id="i-help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3M12 17h.01"/></symbol>
   <symbol id="i-rings" viewBox="0 0 24 24"><circle cx="9" cy="14" r="6"/><circle cx="15" cy="14" r="6"/><path d="m10 4 2-2 2 2-2 2Z"/></symbol>
 </svg>
+<div class="host-bg" aria-hidden="true"><img src="media/bg-diya-wall.webp" alt="" width="720" height="1280" decoding="async"></div>
 
 <header class="top">
   <div class="tband" aria-hidden="true"></div>
