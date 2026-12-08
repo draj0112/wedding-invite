@@ -1,0 +1,619 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="googlebot" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<meta name="format-detection" content="telephone=no">
+<meta name="theme-color" content="#33050F">
+<title>RSVP tracker · Deepakraj &amp; Pavithra</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='29' fill='%235B0B1E' stroke='%23D4A537' stroke-width='3'/%3E%3Ctext x='32' y='40' font-family='Georgia,serif' font-style='italic' font-size='21' fill='%23F5DC93' text-anchor='middle'%3ED%26amp;P%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap">
+<style>
+/* Private host page for the wedding invitation. Not linked from the invite.
+   Shares the invite's palette; replies live in this browser's localStorage. */
+:root{
+  --silk:#5B0B1E; --silk-2:#7A1029; --silk-deep:#33050F; --kumkum:#B3132B;
+  --peacock:#0B5D56; --peacock-2:#0F766B; --peacock-deep:#063C38; --peacock-soft:#E1EFEA;
+  --mango:#2E6A3A; --turmeric:#E8A51C; --marigold:#EA7A12; --rani:#B3195E;
+  --gold:#D4A537; --gold-hi:#F5DC93; --gold-lo:#9A6F22; --gold-ink:#7E5A17; --gold-soft:#EBD49A; --gold-pale:#FBF1DA;
+  --sandal:#F7ECD6; --sandal-2:#F2E2C3; --ivory:#FFF9EE; --line:#EAD8B5; --line-2:#DBC394;
+  --ink:#2A120C; --muted:#6E5546; --cream:#FBEFD3; --cream-2:rgba(251,239,211,.8);
+  --zari:linear-gradient(100deg,#9A6F22,#D4A537 22%,#F7E3A0 38%,#D4A537 52%,#A8781F 70%,#E9C770 86%,#9A6F22);
+  --zari-v:linear-gradient(180deg,#FDF0C4,#EBC872 38%,#D4A537 62%,#A8781F);
+  --butta:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='72' height='72' viewBox='0 0 72 72'%3E%3Cg fill='%23B8892C' fill-opacity='.15'%3E%3Cpath d='M18 8c6 0 10 5 10 11c0 7-5.5 12-12 12c-4 0-7-2.6-7-6c0-3 2.3-5.2 5.4-5.2c2.4 0 3.8-1.4 3.8-3.6c0-3.4-2.6-5-.2-8.2Z'/%3E%3Cpath d='M54 44c6 0 10 5 10 11c0 7-5.5 12-12 12c-4 0-7-2.6-7-6c0-3 2.3-5.2 5.4-5.2c2.4 0 3.8-1.4 3.8-3.6c0-3.4-2.6-5-.2-8.2Z'/%3E%3Ccircle cx='54' cy='18' r='1.7'/%3E%3Ccircle cx='50' cy='18' r='1'/%3E%3Ccircle cx='58' cy='18' r='1'/%3E%3Ccircle cx='54' cy='14' r='1'/%3E%3Ccircle cx='54' cy='22' r='1'/%3E%3Ccircle cx='18' cy='54' r='1.7'/%3E%3Ccircle cx='14' cy='54' r='1'/%3E%3Ccircle cx='22' cy='54' r='1'/%3E%3Ccircle cx='18' cy='50' r='1'/%3E%3Ccircle cx='18' cy='58' r='1'/%3E%3C/g%3E%3C/svg%3E");
+  --butta-d:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='72' height='72' viewBox='0 0 72 72'%3E%3Cg fill='%23D4A537' fill-opacity='.09'%3E%3Cpath d='M18 8c6 0 10 5 10 11c0 7-5.5 12-12 12c-4 0-7-2.6-7-6c0-3 2.3-5.2 5.4-5.2c2.4 0 3.8-1.4 3.8-3.6c0-3.4-2.6-5-.2-8.2Z'/%3E%3Cpath d='M54 44c6 0 10 5 10 11c0 7-5.5 12-12 12c-4 0-7-2.6-7-6c0-3 2.3-5.2 5.4-5.2c2.4 0 3.8-1.4 3.8-3.6c0-3.4-2.6-5-.2-8.2Z'/%3E%3Ccircle cx='54' cy='18' r='1.7'/%3E%3Ccircle cx='50' cy='18' r='1'/%3E%3Ccircle cx='58' cy='18' r='1'/%3E%3Ccircle cx='54' cy='14' r='1'/%3E%3Ccircle cx='54' cy='22' r='1'/%3E%3Ccircle cx='18' cy='54' r='1.7'/%3E%3Ccircle cx='14' cy='54' r='1'/%3E%3Ccircle cx='22' cy='54' r='1'/%3E%3Ccircle cx='18' cy='50' r='1'/%3E%3Ccircle cx='18' cy='58' r='1'/%3E%3C/g%3E%3C/svg%3E");
+  --band:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='26' height='26' viewBox='0 0 26 26'%3E%3Crect width='26' height='26' fill='%235B0B1E'/%3E%3Crect width='26' height='2.2' fill='%23D4A537'/%3E%3Crect y='23.8' width='26' height='2.2' fill='%23D4A537'/%3E%3Ccircle cx='0' cy='5.4' r='1.3' fill='%23F5DC93'/%3E%3Ccircle cx='26' cy='5.4' r='1.3' fill='%23F5DC93'/%3E%3Cpath d='M0 22L13 7.5L26 22Z' fill='%23D4A537'/%3E%3Cpath d='M4.6 22L13 12.6L21.4 22Z' fill='%237A1029'/%3E%3Cpath d='M9 22L13 17.4L17 22Z' fill='%23E8A51C'/%3E%3Crect y='21.2' width='26' height='1' fill='%239A6F22'/%3E%3C/svg%3E");
+  --band-s:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='14' viewBox='0 0 16 14'%3E%3Cg%3E%3Crect width='16' height='14' fill='%235B0B1E'/%3E%3Crect width='16' height='1.4' fill='%23D4A537'/%3E%3Crect y='12.6' width='16' height='1.4' fill='%23D4A537'/%3E%3Cpath d='M0 12L8 3.4L16 12Z' fill='%23D4A537'/%3E%3Cpath d='M4 12L8 7.6L12 12Z' fill='%237A1029'/%3E%3C/g%3E%3C/svg%3E");
+  --band-sf:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='14' viewBox='0 0 16 14'%3E%3Cg transform='translate(0 14) scale(1 -1)'%3E%3Crect width='16' height='14' fill='%235B0B1E'/%3E%3Crect width='16' height='1.4' fill='%23D4A537'/%3E%3Crect y='12.6' width='16' height='1.4' fill='%23D4A537'/%3E%3Cpath d='M0 12L8 3.4L16 12Z' fill='%23D4A537'/%3E%3Cpath d='M4 12L8 7.6L12 12Z' fill='%237A1029'/%3E%3C/g%3E%3C/svg%3E");
+  --serif:"Cormorant Garamond","Playfair Display",Georgia,"Times New Roman",serif;
+  --sans:"Plus Jakarta Sans",Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --tamil:"Noto Serif Tamil","Tamil Sangam MN","Latha","Nirmala UI",serif;
+  --r:20px;
+  --shadow:0 1px 2px rgba(91,11,30,.06),0 18px 38px -22px rgba(91,11,30,.5);
+  --ease:cubic-bezier(.2,.7,.2,1);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;scroll-padding-top:12px;background:var(--silk-deep)}
+/* lining figures everywhere (Cormorant defaults to old-style); !important because the font shorthand resets feature settings */
+*,*::before,*::after{font-feature-settings:"lnum" 1!important}
+body{margin:0;min-height:100vh;background:var(--sandal) var(--butta) 0 0/72px 72px;color:var(--ink);font:400 15px/1.62 var(--sans);overflow-x:hidden;-webkit-font-smoothing:antialiased}
+svg{display:block}
+img{max-width:100%}
+button{font:inherit;color:inherit}
+a{color:inherit}
+p{margin:0 0 .9em}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:8px}
+.ta,[lang=ta]{font-family:var(--tamil)}
+.nw{white-space:nowrap}
+.sr-only{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.wrap{width:min(1080px,calc(100% - 36px));margin-inline:auto}
+.ico{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.ico.sm{width:16px;height:16px}
+.ico.xs{width:13px;height:13px}
+.zt{background:var(--zari-v);-webkit-background-clip:text;background-clip:text;color:transparent}
+
+
+/* ---------- type ---------- */
+h1,h2,h3{font-family:var(--serif);font-weight:600;margin:0;color:var(--silk);letter-spacing:.003em}
+h2{font-size:clamp(34px,9vw,54px);line-height:1.02;font-weight:500;text-wrap:balance}
+h3{font-size:25px;line-height:1.12}
+.kicker{font:600 11px/1.4 var(--sans);letter-spacing:.22em;text-transform:uppercase;color:var(--gold-ink);margin:0}
+.kicker .ta{letter-spacing:.02em;text-transform:none;font-size:12.5px;font-weight:500}
+.muted{color:var(--muted)}
+.fine{font-size:12.5px;line-height:1.55;color:var(--muted);margin:0}
+
+/* ---------- buttons ---------- */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:48px;padding:0 22px;border-radius:999px;border:1px solid transparent;
+  font:600 14.5px/1.1 var(--sans);letter-spacing:.01em;text-decoration:none;cursor:pointer;white-space:nowrap;
+  transition:transform .18s var(--ease),background-color .2s,background-position .6s var(--ease),box-shadow .2s,color .2s,border-color .2s;-webkit-tap-highlight-color:transparent}
+.btn .ico{width:18px;height:18px}
+.btn:active{transform:scale(.97)}
+.btn.primary{background:linear-gradient(180deg,var(--silk-2),var(--silk));color:var(--cream);box-shadow:0 10px 22px -12px rgba(91,11,30,.9),inset 0 1px 0 rgba(255,220,180,.18)}
+.btn.primary:hover{background:linear-gradient(180deg,#8E1631,var(--silk-2))}
+.btn.gold{background:var(--zari);background-size:220% 100%;background-position:0 0;color:var(--silk-deep);border-color:rgba(255,236,180,.6);
+  box-shadow:0 12px 26px -12px rgba(212,165,55,.85),inset 0 1px 0 rgba(255,255,255,.55)}
+.btn.gold:hover{background-position:100% 0}
+.btn.ghost{background:rgba(255,249,238,.75);border-color:var(--gold);color:var(--silk)}
+.btn.ghost:hover{background:#fff}
+.btn.ghost-lt{background:rgba(51,5,15,.32);border-color:rgba(245,220,147,.6);color:var(--cream);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+.btn.ghost-lt:hover{background:rgba(245,220,147,.14)}
+.btn.soft{background:var(--sandal-2);color:var(--silk)}
+.btn.soft:hover{background:#ECD9B4}
+.btn.block{width:100%}
+.btn.sm{min-height:40px;padding:0 15px;font-size:13.5px}
+.linkbtn{background:none;border:0;padding:6px 2px;color:var(--gold-ink);font:600 13px var(--sans);text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+
+/* ---------- surfaces ---------- */
+.card{background:var(--ivory);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--shadow)}
+.frame{position:relative}
+.frame::before{content:"";position:absolute;inset:7px;border:1px solid rgba(212,165,55,.5);border-radius:calc(var(--r) - 6px);pointer-events:none}
+
+/* temple-border zari band (Kanchipuram saree border) */
+.tband{position:relative;height:26px;background:var(--band) 0 0/26px 26px repeat-x;overflow:hidden;z-index:3}
+.tband.flip{transform:scaleY(-1)}
+.tband::after{content:"";position:absolute;top:0;bottom:0;left:0;width:60%;background:linear-gradient(100deg,transparent,rgba(255,244,210,.55) 50%,transparent);
+  transform:translateX(-120%);animation:sweep 6s ease-in-out infinite}
+@keyframes sweep{0%{transform:translateX(-120%)}55%,100%{transform:translateX(260%)}}
+.field{margin:0 0 20px;border:0;padding:0;min-width:0}
+.field > label,.field > legend,.lbl{display:block;font:600 13px var(--sans);color:var(--ink);margin:0 0 8px;padding:0}
+.opt{font-weight:500;color:var(--muted);font-size:12px;margin-left:4px}
+input[type=text],input[type=tel],textarea{width:100%;min-height:50px;padding:13px 15px;border:1px solid var(--line-2);border-radius:14px;background:#fff;font:400 16px/1.4 var(--sans);color:var(--ink);transition:border-color .2s,box-shadow .2s;-webkit-appearance:none;appearance:none}
+textarea{min-height:92px;resize:vertical}
+input::placeholder,textarea::placeholder{color:#A99484}
+input:focus,textarea:focus{outline:none;border-color:var(--gold);box-shadow:0 0 0 4px rgba(212,165,55,.24)}
+.invalid{border-color:#B3261E!important;box-shadow:0 0 0 4px rgba(179,38,30,.12)!important}
+.seg{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.opt-in{position:relative;display:block}
+.opt-in input{position:absolute;inset:0;opacity:0;margin:0;cursor:pointer;z-index:1}
+.opt-in .face{display:flex;align-items:center;gap:10px;min-height:50px;padding:10px 14px;border:1px solid var(--line-2);border-radius:14px;background:#fff;transition:border-color .2s,background-color .2s,box-shadow .2s}
+.opt-in input:checked + .face{border-color:var(--silk);background:#FCEFEA;box-shadow:inset 0 0 0 1px var(--silk)}
+.opt-in input:focus-visible + .face{outline:2px solid var(--gold);outline-offset:2px}
+.seg .face{justify-content:center;font:600 14px var(--sans);text-align:center}
+.tick{width:22px;height:22px;border-radius:50%;border:1.5px solid var(--line-2);display:grid;place-items:center;flex:none;transition:.2s;color:#fff}
+.tick .ico{width:13px;height:13px;stroke-width:3;opacity:0;transition:.2s}
+.opt-in input:checked + .face .tick{background:var(--silk);border-color:var(--silk)}
+.opt-in input:checked + .face .tick .ico{opacity:1}
+.evlist{display:grid;gap:8px}
+.evlist .face b{display:block;font:600 14.5px var(--sans);color:var(--ink)}
+.evlist .face small{display:block;font:500 12px var(--sans);color:var(--muted)}
+.evlist .face .tx{flex:1}
+.pills{display:flex;flex-wrap:wrap;gap:8px}
+.pills .face{min-height:42px;padding:8px 14px;border-radius:999px;font:600 13px var(--sans)}
+.stepper{display:inline-grid;grid-template-columns:50px 64px 50px;align-items:center;border:1px solid var(--line-2);border-radius:999px;background:#fff;overflow:hidden}
+.stepper button{height:50px;border:0;background:none;cursor:pointer;color:var(--silk);display:grid;place-items:center;-webkit-tap-highlight-color:transparent}
+.stepper button:hover{background:var(--sandal)}
+.stepper button:disabled{color:#CDBFAF;cursor:not-allowed;background:none}
+.stepper output{text-align:center;font:600 22px var(--serif);color:var(--ink);font-variant-numeric:lining-nums}
+.yes-only[hidden]{display:none}
+.err{min-height:0;margin:0 0 12px;font:600 13px var(--sans);color:#B3261E}
+.err:empty{display:none}
+.tracker{padding:22px 20px 20px;color:var(--cream);border-color:rgba(212,165,55,.55);
+  background:radial-gradient(120% 80% at 0% 0%,#8A1430,var(--silk) 45%,var(--silk-deep));box-shadow:0 26px 50px -26px rgba(51,5,15,.9)}
+.tracker.frame::before{border-color:rgba(245,220,147,.4)}
+.tr-head{display:flex;align-items:center;gap:10px;margin-bottom:14px}
+.tr-head b{font:600 12px var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--cream)}
+.live{position:relative;width:9px;height:9px;border-radius:50%;background:#4CD08A;flex:none}
+.live::after{content:"";position:absolute;inset:-4px;border-radius:50%;border:2px solid #4CD08A;opacity:0;animation:ping 2s ease-out infinite}
+@keyframes ping{0%{opacity:.7;transform:scale(.6)}100%{opacity:0;transform:scale(1.6)}}
+.tr-head .linkbtn{margin-left:auto;color:var(--gold-hi)}
+.tr-big{display:flex;align-items:baseline;gap:10px;margin-bottom:4px}
+.tr-big b{font:500 66px/1 var(--serif);font-variant-numeric:lining-nums tabular-nums;background:var(--zari-v);-webkit-background-clip:text;background-clip:text;color:transparent}
+.tr-big span{font:500 14px var(--sans);color:var(--cream-2)}
+.tr-stats{display:flex;flex-wrap:wrap;gap:6px 16px;margin:0 0 18px;font:500 13px var(--sans);color:rgba(251,239,211,.72)}
+.tr-stats b{color:var(--gold-hi);font-weight:700}
+.bars{display:grid;gap:12px;margin:0 0 18px}
+.bar-row{display:grid;grid-template-columns:1fr auto;gap:6px 10px;align-items:center;font:600 13px var(--sans);color:var(--cream)}
+.bar-row small{font-weight:500;color:rgba(251,239,211,.65)}
+.bar-row .n{font:600 16px var(--serif);color:var(--gold-hi)}
+.bar{grid-column:1/-1;height:8px;border-radius:99px;background:rgba(255,255,255,.12);overflow:hidden}
+.bar i{display:block;height:100%;width:0;border-radius:inherit;background:linear-gradient(90deg,var(--gold-lo),var(--gold));transition:width .8s var(--ease)}
+.bar-row.main .bar i{background:var(--zari)}
+.diet{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 14px}
+.diet span{font:600 12px var(--sans);padding:6px 10px;border-radius:99px;background:rgba(212,165,55,.16);color:var(--gold-hi);border:1px solid rgba(212,165,55,.3)}
+.diet span b{margin-left:4px}
+.empty{padding:14px;border-radius:14px;border:1px dashed var(--line-2);text-align:center;color:var(--muted);font-size:13.5px;margin-bottom:14px}
+.tracker .empty{border-color:rgba(245,220,147,.35);color:var(--cream-2)}
+.tracker .fine{color:rgba(251,239,211,.6)}
+.entries{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.entry{border:1px solid var(--line);border-radius:16px;padding:12px 14px;background:#fff}
+.entry-top{display:flex;align-items:center;gap:8px}
+.entry-top b{font:600 15px var(--sans);flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis}
+.pill{font:700 10px var(--sans);letter-spacing:.08em;text-transform:uppercase;padding:4px 8px;border-radius:99px}
+.pill.yes{background:var(--peacock-soft);color:var(--peacock)}
+.pill.no{background:#F8E4E2;color:var(--silk)}
+.pill.host{background:var(--gold-pale);color:var(--gold-ink)}
+.entry p{margin:6px 0 0;font:500 12.5px/1.5 var(--sans);color:var(--muted)}
+.entry .del{width:34px;height:34px;border-radius:50%;border:0;background:none;color:var(--muted);cursor:pointer;display:grid;place-items:center}
+.entry .del:hover{background:#F8E4E2;color:#B3261E}
+.toast{position:fixed;left:50%;bottom:calc(92px + env(safe-area-inset-bottom));z-index:120;transform:translate(-50%,16px);max-width:calc(100% - 40px);padding:11px 18px;border-radius:999px;background:var(--silk-deep);border:1px solid rgba(212,165,55,.55);color:var(--cream);font:500 13.5px/1.35 var(--sans);text-align:center;opacity:0;pointer-events:none;transition:opacity .3s,transform .3s var(--ease)}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+/* ---------- host page ---------- */
+.toast{bottom:calc(22px + env(safe-area-inset-bottom))}
+.top{position:relative;text-align:center;color:var(--cream);padding:0 0 46px;
+  background:radial-gradient(120% 90% at 50% 0%,#8A1430,var(--silk) 50%,var(--silk-deep))}
+.top::after{content:"";position:absolute;inset:0;background:var(--butta-d) 0 0/72px 72px;pointer-events:none}
+.top-in{position:relative;z-index:1;padding:28px 18px 0}
+.top .kicker{color:var(--gold-hi);display:inline-flex;align-items:center;gap:7px}
+.top h1{font:500 clamp(42px,12vw,68px)/1 var(--serif);margin:10px 0 8px;color:var(--gold-hi)}
+.top .sub{color:var(--cream-2);margin:0 0 18px;font-size:14px;text-wrap:balance}
+.board{width:min(1060px,calc(100% - 24px));margin:-26px auto 48px;position:relative;z-index:2;display:grid;gap:16px;
+  grid-template-areas:"tracker" "log" "list"}
+.tracker{grid-area:tracker}
+.log{grid-area:log}
+.list{grid-area:list}
+.panel{padding:24px 18px 22px}
+.panel h2{font-size:30px;line-height:1.1;margin:0 0 4px}
+.panel h2 small{font:600 14px var(--sans);color:var(--muted);margin-left:6px}
+.panel > .fine{margin-bottom:18px}
+.paste{padding:14px;border-radius:16px;background:var(--sandal);border:1px dashed var(--line-2);margin:0 0 22px}
+.paste textarea{min-height:96px;font-size:14px;margin-bottom:10px}
+.form-tools{display:flex;justify-content:center;margin-top:10px}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 14px}
+input[type=search]{width:100%;min-height:44px;padding:10px 16px;border:1px solid var(--line-2);border-radius:999px;background:#fff;font:400 15px/1.3 var(--sans);color:var(--ink);margin:0 0 12px;-webkit-appearance:none;appearance:none}
+input[type=search]:focus{outline:none;border-color:var(--gold);box-shadow:0 0 0 4px rgba(212,165,55,.24)}
+.entry .del,.entry .edit{width:34px;height:34px;border-radius:50%;border:0;background:none;color:var(--muted);cursor:pointer;display:grid;place-items:center;flex:none}
+.entry .edit:hover{background:var(--gold-pale);color:var(--gold-ink)}
+.entry.editing{border-color:var(--gold);box-shadow:0 0 0 3px rgba(212,165,55,.25)}
+.list .empty{margin:0}
+.entry-top b{overflow:visible;overflow-wrap:anywhere}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin:2px 0 0}
+.pill{white-space:nowrap}
+.foot-note{text-align:center;margin:0 auto 34px;max-width:56ch;padding:0 18px}
+@media (min-width:940px){
+  .board{grid-template-columns:1.05fr 1fr;grid-template-areas:"tracker log" "list log";align-items:start}
+  .log{position:sticky;top:16px}
+  .panel{padding:28px 26px 24px}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <linearGradient id="goldg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7E3A0"/><stop offset=".45" stop-color="#D4A537"/><stop offset=".75" stop-color="#E9C770"/><stop offset="1" stop-color="#9A6F22"/></linearGradient>
+    <radialGradient id="flame" cx=".5" cy=".72" r=".65"><stop offset="0" stop-color="#FFF6D2"/><stop offset=".42" stop-color="#F4B947"/><stop offset="1" stop-color="#D8692A"/></radialGradient>
+    <radialGradient id="lampglow"><stop offset="0" stop-color="#F7C65C" stop-opacity=".6"/><stop offset="1" stop-color="#F7C65C" stop-opacity="0"/></radialGradient>
+    <linearGradient id="brass" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#9A6F22"/><stop offset=".35" stop-color="#F3D88A"/><stop offset=".6" stop-color="#D4A537"/><stop offset="1" stop-color="#8A6118"/></linearGradient>
+    <linearGradient id="peab" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1F7FB8"/><stop offset=".55" stop-color="#0E4E8A"/><stop offset="1" stop-color="#0B5D56"/></linearGradient>
+    <radialGradient id="eye"><stop offset="0" stop-color="#0A1F3D"/><stop offset=".35" stop-color="#1650A0"/><stop offset=".62" stop-color="#139C86"/><stop offset=".85" stop-color="#D4A537"/><stop offset="1" stop-color="#0B5D56"/></radialGradient>
+  </defs>
+  <symbol id="i-home" viewBox="0 0 24 24"><path d="m3 9.5 9-7 9 7V20a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M9 22V12h6v10"/></symbol>
+  <symbol id="i-heart" viewBox="0 0 24 24"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></symbol>
+  <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></symbol>
+  <symbol id="i-calendar-plus" viewBox="0 0 24 24"><path d="M21 13V6a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h8M16 2v4M8 2v4M3 10h18M19 16v6M16 19h6"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></symbol>
+  <symbol id="i-nav" viewBox="0 0 24 24"><path d="M3 11 22 2l-9 19-2-8-8-2Z"/></symbol>
+  <symbol id="i-clipboard" viewBox="0 0 24 24"><rect x="8" y="2" width="8" height="4" rx="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2M9 12l2 2 4-4M9 17h6"/></symbol>
+  <symbol id="i-compass" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m16.24 7.76-2.12 6.36-6.36 2.12 2.12-6.36z"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+  <symbol id="i-minus" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M5 12h14M12 5v14"/></symbol>
+  <symbol id="i-chev" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92Z"/></symbol>
+  <symbol id="i-msg" viewBox="0 0 24 24"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></symbol>
+  <symbol id="i-bus" viewBox="0 0 24 24"><path d="M8 6v6M15 6v6M2 12h19.6M18 18h3s.5-1.7.8-2.8c.1-.4.2-.8.2-1.2 0-.4-.1-.8-.2-1.2l-1.4-5C20.1 6.8 19.1 6 18 6H4a2 2 0 0 0-2 2v10h3"/><circle cx="7" cy="18" r="2"/><path d="M9 18h5"/><circle cx="16" cy="18" r="2"/></symbol>
+  <symbol id="i-train" viewBox="0 0 24 24"><path d="M8 3.1V7a4 4 0 0 0 8 0V3.1M9 15l-1-1M15 15l1-1"/><path d="M9 19c-2.8 0-5-2.2-5-5v-4a8 8 0 0 1 16 0v4c0 2.8-2.2 5-5 5Z"/><path d="m8 19-2 3M16 19l2 3"/></symbol>
+  <symbol id="i-plane" viewBox="0 0 24 24"><path d="M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2Z"/></symbol>
+  <symbol id="i-metro" viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="15" rx="4"/><path d="M4 11h16M12 3v8M8 15h.01M16 15h.01M8 18l-2 3M16 18l2 3"/></symbol>
+  <symbol id="i-bed" viewBox="0 0 24 24"><path d="M2 4v16M2 8h18a2 2 0 0 1 2 2v10M2 17h20M6 8v9"/></symbol>
+  <symbol id="i-sparkles" viewBox="0 0 24 24"><path d="m12 3-1.9 5.8a2 2 0 0 1-1.3 1.3L3 12l5.8 1.9a2 2 0 0 1 1.3 1.3L12 21l1.9-5.8a2 2 0 0 1 1.3-1.3L21 12l-5.8-1.9a2 2 0 0 1-1.3-1.3Z"/></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01Z"/></symbol>
+  <symbol id="i-sunrise" viewBox="0 0 24 24"><path d="M12 2v8M4.93 10.93l1.41 1.41M2 18h2M20 18h2M19.07 10.93l-1.41 1.41M22 22H2M8 6l4-4 4 4M16 18a4 4 0 0 0-8 0"/></symbol>
+  <symbol id="i-moon" viewBox="0 0 24 24"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></symbol>
+  <symbol id="i-users" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></symbol>
+  <symbol id="i-utensils" viewBox="0 0 24 24"><path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2M7 2v20M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7"/></symbol>
+  <symbol id="i-download" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/></symbol>
+  <symbol id="i-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></symbol>
+  <symbol id="i-share" viewBox="0 0 24 24"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.59 13.51 6.83 3.98M15.41 6.51l-6.82 3.98"/></symbol>
+  <symbol id="i-trash" viewBox="0 0 24 24"><path d="M3 6h18M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></symbol>
+  <symbol id="i-edit" viewBox="0 0 24 24"><path d="M17 3a2.85 2.85 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5Z"/></symbol>
+  <symbol id="i-map" viewBox="0 0 24 24"><path d="M14.1 6 9.9 4 3 7v13l6.9-3 4.2 2 6.9-3V3z"/><path d="M9.9 4v13M14.1 6v13"/></symbol>
+  <symbol id="i-lock" viewBox="0 0 24 24"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></symbol>
+  <symbol id="i-help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3M12 17h.01"/></symbol>
+  <symbol id="i-rings" viewBox="0 0 24 24"><circle cx="9" cy="14" r="6"/><circle cx="15" cy="14" r="6"/><path d="m10 4 2-2 2 2-2 2Z"/></symbol>
+</svg>
+
+<header class="top">
+  <div class="tband" aria-hidden="true"></div>
+  <div class="top-in">
+    <p class="kicker"><svg class="ico sm" aria-hidden="true"><use href="#i-lock"/></svg>Private host page</p>
+    <h1><span class="zt">RSVP tracker</span></h1>
+    <p class="sub"><span class="nw">Deepakraj &amp; Pavithra ·</span> <span class="nw">14 – 18 February 2027</span></p>
+    <a class="btn ghost-lt sm" href="./"><svg class="ico" aria-hidden="true"><use href="#i-home"/></svg>Open the invitation</a>
+  </div>
+</header>
+
+<main class="board">
+  <section class="tracker card frame" aria-labelledby="tr-title">
+    <div class="tr-head"><span class="live" aria-hidden="true"></span><b id="tr-title">Attendee tracker</b></div>
+    <div class="tr-big"><b id="t-guests" aria-live="polite">0</b><span>guests expected</span></div>
+    <p class="tr-stats"><span><b id="t-rsvps">0</b> <span id="t-rsvps-l">replies</span></span><span><b id="t-yes">0</b> attending</span><span><b id="t-no">0</b> declined</span></p>
+    <div class="empty" id="t-empty">No replies saved in this browser yet. Paste a guest’s WhatsApp RSVP or log a phone reply to start the count.</div>
+    <div class="bars" id="t-bars"></div>
+    <div class="diet" id="t-diet"></div>
+    <p class="fine">Counts every reply saved in this browser. Use the same phone or laptop each time.</p>
+  </section>
+
+  <section class="log card frame panel" id="log" aria-labelledby="form-title">
+    <h2 id="form-title">Log a reply</h2>
+    <p class="fine">Paste the RSVP a guest sent on WhatsApp, or fill in a reply you received by call.</p>
+
+    <div class="paste">
+      <label class="lbl" for="paste">Paste a WhatsApp RSVP <span class="opt">optional</span></label>
+      <textarea id="paste" rows="4" placeholder="RSVP · Deepakraj &amp; Pavithra's wedding&#10;Name: …&#10;Attending: Yes, 2 guests&#10;Events: …"></textarea>
+      <button class="btn soft sm" type="button" id="paste-go"><svg class="ico" aria-hidden="true"><use href="#i-clipboard"/></svg>Fill the form from it</button>
+    </div>
+
+    <form id="host-form" novalidate>
+      <div class="field">
+        <label for="f-name">Guest name</label>
+        <input type="text" id="f-name" name="name" autocomplete="off" placeholder="Full name" required maxlength="80">
+      </div>
+      <div class="field">
+        <label for="f-phone">Phone <span class="opt">optional</span></label>
+        <input type="tel" id="f-phone" name="phone" autocomplete="off" inputmode="tel" placeholder="+91" maxlength="20">
+      </div>
+      <fieldset class="field">
+        <legend>Attending?</legend>
+        <div class="seg">
+          <label class="opt-in"><input type="radio" name="attending" value="yes" checked><span class="face">Attending</span></label>
+          <label class="opt-in"><input type="radio" name="attending" value="no"><span class="face">Declined</span></label>
+        </div>
+      </fieldset>
+
+      <div class="yes-only" id="yes-only">
+        <fieldset class="field">
+          <legend>Which celebrations?</legend>
+          <div class="evlist" id="f-events"></div>
+        </fieldset>
+        <div class="field">
+          <span class="lbl" id="g-lbl">Number of guests</span>
+          <div class="stepper" role="group" aria-labelledby="g-lbl">
+            <button type="button" data-step="-1" aria-label="One fewer guest"><svg class="ico" aria-hidden="true"><use href="#i-minus"/></svg></button>
+            <output id="f-guests" aria-live="polite">2</output>
+            <button type="button" data-step="1" aria-label="One more guest"><svg class="ico" aria-hidden="true"><use href="#i-plus"/></svg></button>
+          </div>
+        </div>
+        <fieldset class="field">
+          <legend>Food preference</legend>
+          <div class="pills" id="f-diet"></div>
+          <input type="text" id="f-dietnote" name="dietnote" placeholder="Allergies or notes (optional)" maxlength="140" style="margin-top:10px">
+        </fieldset>
+      </div>
+
+      <div class="field">
+        <label for="f-msg">Message or note <span class="opt">optional</span></label>
+        <textarea id="f-msg" name="message" rows="3" maxlength="400" placeholder="Blessings from the guest, or a note for yourself"></textarea>
+      </div>
+      <p class="err" id="f-err" role="alert"></p>
+      <button class="btn primary block" type="submit" id="f-submit"><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg><span>Save reply</span></button>
+      <div class="form-tools"><button class="linkbtn" type="button" id="f-cancel" hidden>Cancel editing</button></div>
+    </form>
+  </section>
+
+  <section class="list card frame panel" aria-labelledby="list-title">
+    <h2 id="list-title">Replies <small id="l-count"></small></h2>
+    <div class="actions">
+      <button class="btn ghost sm" type="button" id="host-csv"><svg class="ico" aria-hidden="true"><use href="#i-download"/></svg>Export CSV</button>
+      <button class="btn ghost sm" type="button" id="host-copy"><svg class="ico" aria-hidden="true"><use href="#i-copy"/></svg>Copy summary</button>
+      <button class="btn ghost sm" type="button" id="host-clear"><svg class="ico" aria-hidden="true"><use href="#i-trash"/></svg>Clear all</button>
+    </div>
+    <input type="search" id="q" placeholder="Search by name or phone" aria-label="Search replies" hidden>
+    <ul class="entries" id="entries"></ul>
+  </section>
+</main>
+
+<p class="fine foot-note">This page is hidden from search engines and not linked from the invitation. Anyone who opens it sees only the replies saved in their own browser, so your list stays on your device. Export a CSV now and then as a backup.</p>
+<div class="tband" aria-hidden="true"></div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(() => {
+'use strict';
+
+const COUPLE = 'Deepakraj & Pavithra';
+const EVENTS = [
+  { id: 'panthakkal', name: 'Panthakkal', w: 'Sun', d: '14', m: 'Feb', short: 'Sun 14 Feb · 4:30 AM' },
+  { id: 'reception', name: 'Reception', w: 'Wed', d: '17', m: 'Feb', short: 'Wed 17 Feb · 6:00 PM' },
+  { id: 'muhurtham', name: 'Subha Muhurtham', w: 'Thu', d: '18', m: 'Feb', short: 'Thu 18 Feb · 7:30 AM', main: true }
+];
+const DIETS = [['none', 'No preference'], ['veg', 'Vegetarian'], ['jain', 'Jain / no onion-garlic'], ['vegan', 'Vegan'], ['allergy', 'Allergy / other']];
+const MAX_GUESTS = 50;
+
+/* helpers */
+const $ = (s, r = document) => r.querySelector(s);
+const $$ = (s, r = document) => Array.from(r.querySelectorAll(s));
+const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const ic = (n, cls = 'ico') => `<svg class="${cls}" aria-hidden="true"><use href="#i-${n}"/></svg>`;
+const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const evById = id => EVENTS.find(e => e.id === id);
+const dietLabel = v => (DIETS.find(d => d[0] === v) || DIETS[0])[1];
+const newId = () => 'r' + Date.now().toString(36) + Math.random().toString(36).slice(2, 6);
+const norm = s => String(s || '').trim().replace(/\s+/g, ' ').toLowerCase();
+let toastT;
+function toast(msg) {
+  const t = $('#toast'); t.textContent = msg; t.classList.add('show');
+  clearTimeout(toastT); toastT = setTimeout(() => t.classList.remove('show'), 2600);
+}
+async function copyText(text) {
+  try { await navigator.clipboard.writeText(text); return true; } catch (e) {
+    const ta = Object.assign(document.createElement('textarea'), { value: text });
+    ta.setAttribute('readonly', ''); ta.style.cssText = 'position:fixed;opacity:0';
+    document.body.appendChild(ta); ta.select();
+    let ok = false; try { ok = document.execCommand('copy'); } catch (e2) {}
+    ta.remove(); return ok;
+  }
+}
+function download(name, text, type) {
+  const url = URL.createObjectURL(new Blob([text], { type }));
+  const a = Object.assign(document.createElement('a'), { href: url, download: name });
+  document.body.appendChild(a); a.click(); a.remove();
+  setTimeout(() => URL.revokeObjectURL(url), 5000);
+}
+
+/* storage: the same key the invitation uses, so a reply sent from this browser shows up here too */
+const KEY = 'dp-wedding-rsvps-v1';
+let memory = [];
+const store = {
+  all() { try { const v = JSON.parse(localStorage.getItem(KEY)); return Array.isArray(v) ? v : []; } catch (e) { return memory; } },
+  save(list) { memory = list; try { localStorage.setItem(KEY, JSON.stringify(list)); } catch (e) {} }
+};
+
+/* form */
+const form = $('#host-form');
+let guests = 2, editing = null;
+$('#f-events').innerHTML = EVENTS.map(e => `
+  <label class="opt-in"><input type="checkbox" name="events" value="${e.id}" ${e.id !== 'panthakkal' ? 'checked' : ''}>
+    <span class="face"><span class="tx"><b>${e.name}</b><small>${e.short}</small></span><span class="tick">${ic('check')}</span></span></label>`).join('');
+$('#f-diet').innerHTML = DIETS.map(([v, l], i) => `<label class="opt-in"><input type="radio" name="diet" value="${v}" ${i === 0 ? 'checked' : ''}><span class="face">${l}</span></label>`).join('');
+
+function setGuests(n) {
+  guests = Math.max(1, Math.min(MAX_GUESTS, n));
+  $('#f-guests').value = guests; $('#f-guests').textContent = guests;
+  $('[data-step="-1"]').disabled = guests <= 1; $('[data-step="1"]').disabled = guests >= MAX_GUESTS;
+}
+$$('[data-step]').forEach(b => b.addEventListener('click', () => setGuests(guests + Number(b.dataset.step))));
+setGuests(2);
+function syncAttending() { $('#yes-only').hidden = form.attending.value !== 'yes'; }
+$$('input[name=attending]').forEach(r => r.addEventListener('change', syncAttending));
+$('#f-name').addEventListener('input', e => e.target.classList.remove('invalid'));
+
+function fillForm(r) {
+  form.reset();
+  if (r) {
+    $('#f-name').value = r.name; $('#f-phone').value = r.phone || '';
+    $$('input[name=attending]').forEach(x => { x.checked = x.value === (r.attending ? 'yes' : 'no'); });
+    if (r.attending) $$('input[name=events]').forEach(x => { x.checked = r.events.includes(x.value); });
+    $$('input[name=diet]').forEach(x => { x.checked = x.value === (r.diet || 'none'); });
+    $('#f-dietnote').value = r.dietNote || ''; $('#f-msg').value = r.message || '';
+    setGuests(r.guests || 1);
+  } else setGuests(2);
+  $('#f-err').textContent = ''; $('#f-name').classList.remove('invalid');
+  syncAttending();
+}
+function readForm() {
+  const attending = form.attending.value === 'yes';
+  return {
+    name: $('#f-name').value.trim().replace(/\s+/g, ' '),
+    phone: $('#f-phone').value.trim(),
+    attending,
+    events: attending ? $$('input[name=events]:checked').map(x => x.value) : [],
+    guests: attending ? guests : 0,
+    diet: attending ? (form.diet.value || 'none') : 'none',
+    dietNote: attending ? $('#f-dietnote').value.trim() : '',
+    message: $('#f-msg').value.trim()
+  };
+}
+function validate(r) {
+  if (r.name.length < 2) { $('#f-name').classList.add('invalid'); $('#f-name').focus(); return 'Please enter the guest’s name.'; }
+  if (r.attending && !r.events.length) return 'Please choose at least one celebration.';
+  return '';
+}
+function startEdit(r) {
+  editing = r.id; fillForm(r);
+  $('#form-title').textContent = 'Edit reply'; $('#f-submit span').textContent = 'Update reply'; $('#f-cancel').hidden = false;
+  renderList();
+  $('#log').scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' });
+  setTimeout(() => $('#f-name').focus({ preventScroll: true }), 350);
+}
+function stopEdit() {
+  editing = null; fillForm(null);
+  $('#form-title').textContent = 'Log a reply'; $('#f-submit span').textContent = 'Save reply'; $('#f-cancel').hidden = true;
+}
+$('#f-cancel').addEventListener('click', () => { stopEdit(); renderList(); });
+
+form.addEventListener('submit', ev => {
+  ev.preventDefault();
+  const data = readForm(), err = validate(data);
+  $('#f-err').textContent = err; if (err) return;
+  let list = store.all();
+  const now = new Date().toISOString();
+  if (editing && list.some(r => r.id === editing)) {
+    list = list.map(r => r.id === editing ? Object.assign({}, r, data, { at: now }) : r);
+    toast(`Updated ${data.name}’s reply`);
+  } else {
+    const same = list.find(r => norm(r.name) === norm(data.name));
+    if (same) {
+      if (!confirm(`There is already a reply from ${same.name}. Replace it with this one?`)) {
+        $('#f-err').textContent = 'Not saved. To keep both, add a surname or initial so the names differ.';
+        return;
+      }
+      list = list.map(r => r.id === same.id ? Object.assign({}, r, data, { at: now }) : r);
+      toast(`Replaced ${data.name}’s reply`);
+    } else {
+      list.push(Object.assign({ id: newId(), at: now, source: 'host' }, data));
+      toast(`Saved ${data.name}’s reply`);
+    }
+  }
+  store.save(list); stopEdit(); $('#paste').value = ''; render(true);
+});
+
+/* read the RSVP message the invitation pre-fills for guests to send on WhatsApp */
+function parseReply(text) {
+  const t = String(text || '').replace(/\r/g, '').replace(/[‎‏]/g, '');
+  const mm = t.match(/\bMessage:[ \t]*([\s\S]+)$/i);
+  const head = mm ? t.slice(0, mm.index) : t;
+  const get = re => { const m = head.match(re); return m ? m[1].trim() : ''; };
+  const name = get(/\bName:[ \t]*(.+)/i);
+  if (!name) return null;
+  const att = get(/\bAttending:[ \t]*(.+)/i);
+  const attending = !att || !/sorry|unable|not attend|decline|^no\b/i.test(att);
+  const g = att.match(/(\d+)\s*guest/i);
+  const evLine = norm(get(/\bEvents?:[ \t]*(.+)/i));
+  let events = EVENTS.filter(e => evLine.includes(e.name.toLowerCase()) || evLine.includes(e.id)).map(e => e.id);
+  if (attending && !events.length) events = ['muhurtham'];
+  const food = get(/\bFood:[ \t]*(.+)/i);
+  let diet = 'none', dietNote = '';
+  if (food) {
+    const d = DIETS.slice().sort((a, b) => b[1].length - a[1].length).find(([, l]) => food.toLowerCase().startsWith(l.toLowerCase()));
+    if (d) { diet = d[0]; const rest = food.slice(d[1].length).trim(); const p = rest.match(/^\((.*)\)$/); dietNote = p ? p[1].trim() : rest; }
+    else { diet = 'allergy'; dietNote = food; }
+  }
+  return {
+    name: name.replace(/\s+/g, ' '), phone: get(/\bPhone:[ \t]*(.+)/i), attending,
+    events: attending ? events : [], guests: attending ? Math.max(1, Math.min(MAX_GUESTS, g ? Number(g[1]) : 1)) : 0,
+    diet: attending ? diet : 'none', dietNote: attending ? dietNote : '', message: mm ? mm[1].trim() : ''
+  };
+}
+$('#paste-go').addEventListener('click', () => {
+  const r = parseReply($('#paste').value);
+  if (!r) { toast('No RSVP found. Paste the whole message, starting with “RSVP ·”.'); $('#paste').focus(); return; }
+  fillForm(r);
+  toast(`Filled in ${r.name}’s reply. Check it, then tap Save.`);
+  form.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' });
+});
+
+/* tracker */
+const lastShown = {};
+function animateNum(el, to) {
+  const from = lastShown[el.id] == null ? 0 : lastShown[el.id]; lastShown[el.id] = to;
+  if (reduce || from === to) { el.textContent = to; return; }
+  const t0 = performance.now(), dur = 700;
+  const step = t => { const k = Math.min(1, (t - t0) / dur), e = 1 - Math.pow(1 - k, 3); el.textContent = Math.round(from + (to - from) * e); if (k < 1) requestAnimationFrame(step); };
+  requestAnimationFrame(step);
+}
+function totals(list) {
+  const yes = list.filter(r => r.attending), per = {}, diet = {};
+  EVENTS.forEach(e => { per[e.id] = 0; });
+  yes.forEach(r => { r.events.forEach(id => { if (id in per) per[id] += r.guests; }); if (r.diet && r.diet !== 'none') diet[r.diet] = (diet[r.diet] || 0) + r.guests; });
+  return { replies: list.length, yes: yes.length, no: list.length - yes.length, guests: yes.reduce((s, r) => s + r.guests, 0), per, diet };
+}
+function renderTracker() {
+  const list = store.all(), t = totals(list);
+  animateNum($('#t-guests'), t.guests); animateNum($('#t-rsvps'), t.replies); animateNum($('#t-yes'), t.yes); animateNum($('#t-no'), t.no);
+  $('#t-rsvps-l').textContent = t.replies === 1 ? 'reply' : 'replies';
+  $('#t-empty').hidden = list.length > 0;
+  const max = Math.max(1, t.guests);
+  $('#t-bars').innerHTML = list.length ? EVENTS.map(e => `
+    <div class="bar-row ${e.main ? 'main' : ''}"><span>${e.name} <small>· ${e.w} ${e.d} ${e.m}</small></span><span class="n">${t.per[e.id]}</span>
+      <div class="bar" role="img" aria-label="${t.per[e.id]} guests for ${e.name}"><i data-w="${(t.per[e.id] / max * 100).toFixed(1)}"></i></div></div>`).join('') : '';
+  requestAnimationFrame(() => $$('#t-bars i').forEach(i => { i.style.width = i.dataset.w + '%'; }));
+  $('#t-diet').innerHTML = Object.entries(t.diet).map(([k, n]) => `<span>${esc(dietLabel(k))}<b>${n}</b></span>`).join('');
+}
+
+/* list */
+const fmtTime = iso => { try { return new Date(iso).toLocaleString(undefined, { day: 'numeric', month: 'short', hour: 'numeric', minute: '2-digit' }); } catch (e) { return iso; } };
+function renderList() {
+  const all = store.all(), q = norm($('#q').value);
+  $('#q').hidden = all.length < 6;
+  $('#l-count').textContent = all.length ? `· ${all.length}` : '';
+  const list = all.filter(r => !q || norm(r.name).includes(q) || String(r.phone || '').replace(/\s/g, '').includes(q.replace(/\s/g, '')))
+    .sort((a, b) => (b.at || '').localeCompare(a.at || ''));
+  $('#entries').innerHTML = list.length ? list.map(r => `
+    <li class="entry ${r.id === editing ? 'editing' : ''}">
+      <div class="entry-top"><b>${esc(r.name)}</b>
+        <button class="edit" type="button" data-edit="${esc(r.id)}" aria-label="Edit reply from ${esc(r.name)}">${ic('edit', 'ico sm')}</button>
+        <button class="del" type="button" data-del="${esc(r.id)}" aria-label="Delete reply from ${esc(r.name)}">${ic('trash', 'ico sm')}</button></div>
+      <div class="tags"><span class="pill ${r.attending ? 'yes' : 'no'}">${r.attending ? r.guests + ' attending' : 'Declined'}</span>${r.source === 'guest' ? '<span class="pill host">Invite form</span>' : ''}</div>
+      ${r.attending ? `<p>${r.events.map(id => evById(id) ? evById(id).name : esc(id)).join(' · ')}${r.diet && r.diet !== 'none' ? ' · ' + esc(dietLabel(r.diet)) : ''}${r.dietNote ? ' (' + esc(r.dietNote) + ')' : ''}</p>` : ''}
+      <p>${r.phone ? esc(r.phone) + ' · ' : ''}${esc(fmtTime(r.at))}</p>
+      ${r.message ? `<p style="font-style:italic">“${esc(r.message)}”</p>` : ''}
+    </li>`).join('') : `<li class="empty">${all.length ? 'No replies match that search.' : 'No replies saved in this browser yet.'}</li>`;
+}
+$('#q').addEventListener('input', renderList);
+$('#entries').addEventListener('click', ev => {
+  const ed = ev.target.closest('[data-edit]');
+  if (ed) { const r = store.all().find(x => x.id === ed.dataset.edit); if (r) startEdit(r); return; }
+  const b = ev.target.closest('[data-del]'); if (!b) return;
+  const r = store.all().find(x => x.id === b.dataset.del); if (!r) return;
+  if (!confirm(`Delete the reply from ${r.name}?`)) return;
+  store.save(store.all().filter(x => x.id !== r.id));
+  if (editing === r.id) stopEdit();
+  render(); toast('Reply deleted');
+});
+
+const csvCell = v => { let s = String(v == null ? '' : v); if (/^[=+\-@]/.test(s)) s = "'" + s; return /[",\n]/.test(s) ? '"' + s.replace(/"/g, '""') + '"' : s; };
+$('#host-csv').addEventListener('click', () => {
+  const list = store.all(); if (!list.length) { toast('No replies to export yet'); return; }
+  const head = ['Name', 'Phone', 'Attending', 'Guests', ...EVENTS.map(e => e.name), 'Food', 'Food notes', 'Message', 'Logged by', 'Saved'];
+  const rows = list.map(r => [r.name, r.phone, r.attending ? 'Yes' : 'No', r.guests, ...EVENTS.map(e => r.events.includes(e.id) ? r.guests : 0), dietLabel(r.diet), r.dietNote, r.message, r.source === 'guest' ? 'Guest (invite form)' : 'Host', r.at]);
+  download('deepakraj-pavithra-rsvps.csv', '﻿' + [head, ...rows].map(r => r.map(csvCell).join(',')).join('\r\n'), 'text/csv;charset=utf-8');
+  toast(`Exported ${list.length} repl${list.length === 1 ? 'y' : 'ies'}`);
+});
+$('#host-copy').addEventListener('click', async () => {
+  const t = totals(store.all());
+  const text = [`${COUPLE} · RSVP summary`, `${t.guests} guests expected from ${t.yes} acceptance${t.yes === 1 ? '' : 's'} (${t.no} declined)`,
+    ...EVENTS.map(e => `${e.name} (${e.w} ${e.d} ${e.m}): ${t.per[e.id]}`),
+    ...Object.entries(t.diet).map(([k, n]) => `${dietLabel(k)}: ${n}`)].join('\n');
+  toast((await copyText(text)) ? 'Summary copied' : 'Could not copy');
+});
+$('#host-clear').addEventListener('click', () => {
+  const n = store.all().length; if (!n) { toast('Nothing to clear'); return; }
+  if (!confirm(`Delete all ${n} saved repl${n === 1 ? 'y' : 'ies'} from this browser? This cannot be undone. Export a CSV first if you need a copy.`)) return;
+  store.save([]); stopEdit(); render(); toast('All replies cleared');
+});
+
+function render() { renderTracker(); renderList(); }
+window.addEventListener('storage', e => { if (e.key === KEY) render(); });
+render();
+})();
+</script>
+</body>
+</html>
